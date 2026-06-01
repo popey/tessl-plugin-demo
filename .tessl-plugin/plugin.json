@@ -1,0 +1,6 @@
+{
+  "name": "popey/demo-skill",
+  "version": "0.1.0",
+  "description": "Demo plugin for testing tesslio GitHub Actions",
+  "private": true
+}

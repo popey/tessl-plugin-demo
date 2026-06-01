@@ -1,0 +1,22 @@
+name: Tessl Skill Eval
+on:
+  pull_request:
+    paths:
+      - '**/SKILL.md'
+      - '**/evals/**'
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      pull-requests: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: popey/skill-eval@fix/plugin-terminology
+        with:
+          eval-workspace: popey
+          eval-generate-scenarios: true
+          eval-scenario-count: 3
+          tessl-token: ${{ secrets.TESSL_TOKEN }}
