@@ -16,6 +16,8 @@ When asked to write or review a git commit message:
 
 4. Do not reference ticket numbers or issue IDs in the subject line. Put them in the body if needed.
 
+5. If a commit fixes a bug, the message body should briefly describe the root cause, not just the symptom.
+
 Examples of good commit messages:
 
 ```
